@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok Live Voice Assistant — Android APK</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #131a2e;
+      --surface-2: #1a233d;
+      --border: #273254;
+      --text: #eef2ff;
+      --muted: #9aa7c7;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --pink: #fb7185;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, #162447 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .hero {
+      background: linear-gradient(145deg, rgba(56, 189, 248, 0.12), rgba(251, 113, 133, 0.08));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 26px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #04130a;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-size: 1rem;
+      box-shadow: 0 8px 24px rgba(34, 197, 94, 0.28);
+    }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .meta {
+      margin-top: 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    h2 {
+      font-size: 1.35rem;
+      margin: 34px 0 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1.04rem;
+      color: var(--accent);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .steps {
+      display: grid;
+      gap: 12px;
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .step-num {
+      flex: 0 0 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+    .step h3 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+    }
+    .step p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    code {
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: #bae6fd;
+    }
+    footer {
+      margin-top: 42px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">Android APK • v1.6.7 Compat</span>
+      <h1>TikTok Live Voice Assistant</h1>
+      <p class="subtitle">
+        Read TikTok LIVE comments aloud in real time with natural Malay &amp; English neural voices,
+        Bluetooth speaker routing, 1000 Hz censor beeps, automatic GitHub Gist shortform sync,
+        and instant buyer thank-yous.
+      </p>
+      <div class="actions">
+        <a class="btn-primary" href="./TikTokVoiceCompat.apk" download>
+          Download TikTokVoiceCompat.apk
+        </a>
+        <a class="btn-secondary" href="https://github.com/mirzaarsyad74-cmyk/TikTokLiveVoice-Releases">
+          View on GitHub
+        </a>
+      </div>
+      <div class="meta">
+        Requires Android 8.0+ (API 26+) • Size: ~45.4 MB • Works on standard Android devices
+      </div>
+    </section>
+
+    <h2>What Functions Does This APK Have?</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Live Comment-to-Speech</h3>
+        <p>Connects to any TikTok LIVE via <code>@username</code>, Live URL, or Room ID and speaks comments with priority queueing (Buyers → Gifts/Follows → Comments) plus Pause, Skip, and Clear controls.</p>
+      </article>
+      <article class="card">
+        <h3>Online &amp; Offline Neural Voices</h3>
+        <p>Use Online Edge Neural voices (Malay &amp; English) or download 24+ 100% offline Sherpa-ONNX packs (Supertonic 3, Piper VITS, KittenTTS, Kokoro) with Male/Female filtering.</p>
+      </article>
+      <article class="card">
+        <h3>Bluetooth Speaker Output</h3>
+        <p>Route TTS audio directly to your phone speaker or paired Bluetooth speaker/earbuds with auto-switch, volume control, and instant voice testing.</p>
+      </article>
+      <article class="card">
+        <h3>Auto-Sync Shortform Dictionary</h3>
+        <p>Expands Malay &amp; English chat shortforms (e.g. <code>abg</code> → <code>abang</code>) and auto-syncs from your GitHub Gist <code>kamus.txt</code> on startup and live start.</p>
+      </article>
+      <article class="card">
+        <h3>Bad-Word Filter &amp; Real Beep</h3>
+        <p>Censors blocked words with a real 1000 Hz audio beep or skips the whole comment, plus link/emoji filtering and spam cooldown.</p>
+      </article>
+      <article class="card">
+        <h3>Buyer &amp; Gift Thank-Yous</h3>
+        <p>Automatically thanks buyers, gifters, followers, and sharers with customizable Malay/English templates, buyer chime, and Quick Thank-You Buyer button.</p>
+      </article>
+    </div>
+
+    <h2>How to Use</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div>
+          <h3>Install the APK</h3>
+          <p>Tap <strong>Download TikTokVoiceCompat.apk</strong> above, open the file on your Android phone, and allow installation from unknown sources if prompted.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div>
+          <h3>Pick Your Voice &amp; Audio Device</h3>
+          <p>Open the <strong>Settings</strong> tab, select <strong>English</strong> or <strong>Melayu</strong>, pick <strong>Online Neural</strong> or download an <strong>Offline Sherpa-ONNX</strong> voice, choose your speaker/Bluetooth device, and tap <strong>Test Voice</strong>.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div>
+          <h3>Configure Filter &amp; Gist Shortforms</h3>
+          <p>In the <strong>Filter</strong> tab, keep or edit your GitHub Gist URL (<code>kamus.txt</code>) — it auto-syncs on app open and live start — and choose <strong>Replace with Beep</strong> or <strong>Skip Whole Comment</strong>.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div>
+          <h3>Start Your LIVE Assistant</h3>
+          <p>Go to the <strong>Home</strong> tab, enter your TikTok <code>@username</code> or Live URL (or share from TikTok), and tap <strong>Start Assistant</strong>.</p>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <span>TikTok Live Voice Assistant • Compat Build v1.6.7</span>
+      <a href="./README.md">Read full README.md</a>
+    </footer>
+  </main>
+</body>
+</html>

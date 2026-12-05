@@ -1,0 +1,11 @@
+# Track only the release APK, GitHub Page, and README
+android/
+windows/
+assets/
+dist/
+TikTokVoiceHost.apk
+*.jks
+*.keystore
+.gradle/
+.idea/
+*.log
